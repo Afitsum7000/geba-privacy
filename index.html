@@ -8,12 +8,12 @@
 <style>
   :root {
     --bg: #F3F5F6; --card: #FFFFFF; --text: #16191C; --sub: #4F5861;
-    --line: #E2E6E9; --accent: #0C8F56; --accent-soft: #E3F6EC; --amber-soft: #FFF4DD; --amber-ink: #7A4E00;
+    --line: #E2E6E9; --accent: #1F4E9E; --accent-soft: #E7EEF9; --amber-soft: #FFF4DD; --amber-ink: #7A4E00;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --bg: #101214; --card: #1D2024; --text: #F3F5F6; --sub: #A3ABB3;
-      --line: #2A2E33; --accent: #3DDC97; --accent-soft: #15301F; --amber-soft: #33270F; --amber-ink: #F5C46B;
+      --line: #2A2E33; --accent: #A9C4F5; --accent-soft: #172846; --amber-soft: #33270F; --amber-ink: #F5C46B;
     }
   }
   * { box-sizing: border-box; }
@@ -25,8 +25,13 @@
   }
   .wrap { max-width: 680px; margin: 0 auto; padding: 20px 18px 48px; }
   header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 22px; }
-  .dot { width: 34px; height: 34px; border-radius: 10px; background: linear-gradient(135deg, #2BC983, #0C8F56); }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 22px; }
+  .icon { width: 56px; height: 56px; flex: none; display: block; }
+  a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .contact li a { display: inline-block; min-height: 44px; line-height: 44px; }
+  ol { margin: 0; padding-left: 22px; }
+  .path { font-weight: 600; }
+  .tip { color: var(--sub); font-size: 15px; margin-top: 10px; }
   nav a {
     display: inline-block; min-height: 44px; line-height: 44px; padding: 0 16px; margin-left: 6px;
     border-radius: 22px; border: 1px solid var(--line); background: var(--card);
@@ -44,17 +49,17 @@
   li { margin: 6px 0; }
   li strong { color: var(--accent); }
   p { margin: 0 0 8px; }
-  .placeholder { font-family: ui-monospace, Consolas, monospace; font-size: 15px; background: var(--bg); padding: 1px 6px; border-radius: 6px; }
   hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0 8px; }
   footer { color: var(--sub); font-size: 14px; text-align: center; margin-top: 32px; }
   [lang="am"] { line-height: 1.75; }
+  nav a[lang] { line-height: 44px; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
 <header>
-  <div class="brand"><span class="dot" aria-hidden="true"></span>Geba · ገባ</div>
+  <div class="brand"><svg class="icon" role="img" aria-label="Geba icon" xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="18.0 18.0 72 72"><defs><clipPath id="geba-icon-clip"><rect x="18.0" y="18.0" width="72" height="72" rx="15.84"/></clipPath></defs><g clip-path="url(#geba-icon-clip)"><rect width="108" height="108" fill="#1F4E9E"/><path d="M49.56932773109244 74.25V55.98529411764706Q49.56932773109244 50.99369747899159 48.80357142857143 47.845588235294116Q48.03781512605042 44.69747899159664 46.47794117647059 42.99579831932773Q44.918067226890756 41.294117647058826 42.42226890756302 40.641806722689076Q39.9264705882353 39.989495798319325 36.40966386554622 39.989495798319325H35.89915966386555Q34.82142857142857 42.48529411764706 33.31827731092437 43.364495798319325Q31.81512605042017 44.24369747899159 29.88655462184874 44.24369747899159H28.241596638655462L30.680672268907564 33.75H37.65756302521009Q45.31512605042017 33.75 49.96638655462185 35.905462184873954Q54.617647058823536 38.0609243697479 56.688025210084035 42.48529411764706Q58.758403361344534 46.90966386554622 58.758403361344534 53.71638655462185V74.25Z" fill="#FFFFFF"/><path d="M61.76,47.49 A8.50,8.50 0 0 1 61.76,60.51" fill="none" stroke="#FFFFFF" stroke-width="5.0" stroke-linecap="round"/><path d="M66.26,42.13 A15.50,15.50 0 0 1 66.26,65.87" fill="none" stroke="#FFFFFF" stroke-width="5.0" stroke-linecap="round"/></g></svg><span>Geba · ገባ</span></div>
   <nav aria-label="Language"><a href="#en">English</a><a href="#am" lang="am">አማርኛ</a></nav>
 </header>
 
@@ -63,8 +68,8 @@
 <section id="en" lang="en">
   <h1>Privacy policy</h1>
   <p class="meta">
-    App: Geba (Android) · Last updated: 25 December 2026<br>
-    Publisher: <span class="placeholder">[PUBLISHER NAME]</span> · Contact: <span class="placeholder">[CONTACT EMAIL]</span>
+    App: Geba (Android) · Last updated: 26 December 2026<br>
+    Developer: Fitsum · Email: <a href="mailto:fitsumk222@gmail.com">fitsumk222@gmail.com</a> · Phone: <a href="tel:+251964292054">+251 964 292 054</a>
   </p>
 
   <div class="card summary">
@@ -138,13 +143,38 @@
   </div>
 
   <div class="card">
+    <h2>How to delete your data</h2>
+    <p>Everything the app saves is on your phone, so you delete it there. We have no copy to delete.</p>
+    <ol>
+      <li>Open your phone’s <span class="path">Settings › Apps › Geba</span>.</li>
+      <li>Tap <span class="path">Storage › Clear storage</span> (on some phones <span class="path">Clear data</span>). This deletes all payments, totals and settings.</li>
+      <li>Or uninstall Geba: this also deletes everything.</li>
+    </ol>
+    <p class="tip">Menu names differ a little between phones.</p>
+  </div>
+
+  <div class="card">
+    <h2>How to turn off notification access</h2>
+    <ol>
+      <li>Open your phone’s <span class="path">Settings</span> and search for <span class="path">notification access</span>.</li>
+      <li>Or go to <span class="path">Settings › Apps › Special app access › Notification read, reply &amp; control</span> (the name differs a little between phones).</li>
+      <li>Tap <span class="path">Geba</span> and turn it off.</li>
+    </ol>
+    <p class="tip">After that, Geba cannot see any notification, and the app shows a red “Notification access is off” warning.</p>
+  </div>
+
+  <div class="card">
     <h2>Children</h2>
     <p>Geba is a tool for drivers and is not meant for children.</p>
   </div>
 
   <div class="card">
     <h2>Changes and contact</h2>
-    <p>If this policy changes, this page and its date are updated. Questions: <span class="placeholder">[CONTACT EMAIL]</span></p>
+    <p>If this policy changes, this page and its date are updated. For questions, contact the developer, Fitsum:</p>
+    <ul class="contact">
+      <li>Email: <a href="mailto:fitsumk222@gmail.com">fitsumk222@gmail.com</a></li>
+      <li>Phone: <a href="tel:+251964292054">+251 964 292 054</a></li>
+    </ul>
   </div>
 </section>
 
@@ -154,8 +184,8 @@
 <section id="am" lang="am">
   <h1>የግላዊነት ፖሊሲ</h1>
   <p class="meta">
-    መተግበሪያ፦ ገባ (Geba፣ ለAndroid) · የተሻሻለው፦ ታኅሣሥ 16 ቀን 2019 ዓ.ም. (25 December 2026)<br>
-    አሳታሚ፦ <span class="placeholder">[PUBLISHER NAME]</span> · አድራሻ፦ <span class="placeholder">[CONTACT EMAIL]</span>
+    መተግበሪያ፦ ገባ (Geba፣ ለAndroid) · የተሻሻለው፦ ታኅሣሥ 17 ቀን 2019 ዓ.ም. (26 December 2026)<br>
+    አዘጋጅ፦ ፍጹም (Fitsum) · ኢሜይል፦ <a href="mailto:fitsumk222@gmail.com">fitsumk222@gmail.com</a> · ስልክ፦ <a href="tel:+251964292054">+251 964 292 054</a>
   </p>
 
   <div class="card summary">
@@ -229,18 +259,43 @@
   </div>
 
   <div class="card">
+    <h2>ውሂብዎን እንዴት እንደሚሰርዙ</h2>
+    <p>መተግበሪያው የሚያስቀምጠው ሁሉ በስልክዎ ላይ ስለሆነ የሚሰርዙትም እዚያው ነው። እኛ የምንሰርዘው ቅጂ የለንም።</p>
+    <ol>
+      <li>የስልክዎን <span class="path">Settings › Apps › Geba</span> ይክፈቱ።</li>
+      <li><span class="path">Storage › Clear storage</span> (በአንዳንድ ስልኮች <span class="path">Clear data</span>) ይንኩ። ይህ ሁሉንም ክፍያዎች፣ ድምሮችና ቅንብሮች ይሰርዛል።</li>
+      <li>ወይም ገባን ያራግፉ፤ ይህም ሁሉንም ይሰርዛል።</li>
+    </ol>
+    <p class="tip">የምናሌዎቹ ስሞች ከስልክ ስልክ ትንሽ ይለያያሉ።</p>
+  </div>
+
+  <div class="card">
+    <h2>የማሳወቂያ መዳረሻን እንዴት እንደሚያጠፉ</h2>
+    <ol>
+      <li>የስልክዎን <span class="path">Settings</span> ይክፈቱና <span class="path">notification access</span> ብለው ይፈልጉ።</li>
+      <li>ወይም ወደ <span class="path">Settings › Apps › Special app access › Notification read, reply &amp; control</span> ይሂዱ (ስሙ ከስልክ ስልክ ትንሽ ይለያያል)።</li>
+      <li><span class="path">Geba</span>ን ይንኩና ያጥፉት።</li>
+    </ol>
+    <p class="tip">ከዚያ በኋላ ገባ ምንም ማሳወቂያ ማየት አይችልም፤ መተግበሪያውም ቀይ «የማሳወቂያ ፈቃድ ጠፍቷል» ማስጠንቀቂያ ያሳያል።</p>
+  </div>
+
+  <div class="card">
     <h2>ልጆች</h2>
     <p>ገባ ለሾፌሮች የተሠራ መሣሪያ ነው፤ ለልጆች የታሰበ አይደለም።</p>
   </div>
 
   <div class="card">
     <h2>ለውጦችና አድራሻ</h2>
-    <p>ይህ ፖሊሲ ከተቀየረ፣ ይህ ገጽና ቀኑ ይሻሻላሉ። ለጥያቄ፦ <span class="placeholder">[CONTACT EMAIL]</span></p>
+    <p>ይህ ፖሊሲ ከተቀየረ፣ ይህ ገጽና ቀኑ ይሻሻላሉ። ለጥያቄ አዘጋጁን ፍጹምን ያግኙ፦</p>
+    <ul class="contact">
+      <li>ኢሜይል፦ <a href="mailto:fitsumk222@gmail.com">fitsumk222@gmail.com</a></li>
+      <li>ስልክ፦ <a href="tel:+251964292054">+251 964 292 054</a></li>
+    </ul>
   </div>
 </section>
 </main>
 
-<footer>Geba · ገባ · 2026</footer>
+<footer>Geba · ገባ · Fitsum · ፍጹም · 2026</footer>
 </div>
 </body>
 </html>
