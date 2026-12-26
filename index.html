@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index">
+<title>Geba · Privacy policy · ግላዊነት</title>
+<style>
+  :root {
+    --bg: #F3F5F6; --card: #FFFFFF; --text: #16191C; --sub: #4F5861;
+    --line: #E2E6E9; --accent: #0C8F56; --accent-soft: #E3F6EC; --amber-soft: #FFF4DD; --amber-ink: #7A4E00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101214; --card: #1D2024; --text: #F3F5F6; --sub: #A3ABB3;
+      --line: #2A2E33; --accent: #3DDC97; --accent-soft: #15301F; --amber-soft: #33270F; --amber-ink: #F5C46B;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Ethiopic", Nyala, Ebrima, sans-serif;
+    font-size: 17px; line-height: 1.6;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 20px 18px 48px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 22px; }
+  .dot { width: 34px; height: 34px; border-radius: 10px; background: linear-gradient(135deg, #2BC983, #0C8F56); }
+  nav a {
+    display: inline-block; min-height: 44px; line-height: 44px; padding: 0 16px; margin-left: 6px;
+    border-radius: 22px; border: 1px solid var(--line); background: var(--card);
+    color: var(--text); text-decoration: none; font-weight: 600; font-size: 16px;
+  }
+  h1 { font-size: 28px; line-height: 1.25; margin: 28px 0 6px; }
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  .meta { color: var(--sub); font-size: 15px; margin: 0 0 18px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; margin: 14px 0; }
+  .summary { background: var(--accent-soft); border-color: transparent; }
+  .summary p { margin: 0; font-weight: 600; }
+  .notice { background: var(--amber-soft); border-color: transparent; color: var(--amber-ink); }
+  .notice p { margin: 0; }
+  ul { margin: 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  li strong { color: var(--accent); }
+  p { margin: 0 0 8px; }
+  .placeholder { font-family: ui-monospace, Consolas, monospace; font-size: 15px; background: var(--bg); padding: 1px 6px; border-radius: 6px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0 8px; }
+  footer { color: var(--sub); font-size: 14px; text-align: center; margin-top: 32px; }
+  [lang="am"] { line-height: 1.75; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand"><span class="dot" aria-hidden="true"></span>Geba · ገባ</div>
+  <nav aria-label="Language"><a href="#en">English</a><a href="#am" lang="am">አማርኛ</a></nav>
+</header>
+
+<!-- ================= ENGLISH ================= -->
+<main>
+<section id="en" lang="en">
+  <h1>Privacy policy</h1>
+  <p class="meta">
+    App: Geba (Android) · Last updated: 25 December 2026<br>
+    Publisher: <span class="placeholder">[PUBLISHER NAME]</span> · Contact: <span class="placeholder">[CONTACT EMAIL]</span>
+  </p>
+
+  <div class="card summary">
+    <p>Geba reads telebirr payment notifications from 127 to say the amount and the payer’s name aloud. Everything stays on your phone. The app has no internet permission, so nothing leaves the phone.</p>
+  </div>
+
+  <div class="card notice">
+    <p>Geba is not an official telebirr or Ethio telecom app, and is not connected to them.</p>
+  </div>
+
+  <div class="card">
+    <h2>What it reads</h2>
+    <ul>
+      <li>Only notifications from 127 in your phone’s SMS app, and only while the app is ON. Every other notification is ignored at once.</li>
+      <li>From a payment it uses the amount, the payer’s name, the hidden number as telebirr shows it (like 2519****2763) and the transaction number.</li>
+      <li>It never keeps the message text or your balance.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>What it saves, on this phone only</h2>
+    <ul>
+      <li>Today’s payments: amount, payer’s name, hidden number and time.</li>
+      <li>Transaction numbers, so a payment is said only once.</li>
+      <li>Each day’s total and number of payments, without names.</li>
+      <li>Your settings, and which phone voice sounds male (voice names and their measured pitch).</li>
+      <li>Payments above your speaking limit are not saved, except the one payment you wait for with Check payment.</li>
+    </ul>
+    <p style="margin-top:10px">This is kept in the app’s private storage, which other apps cannot read.</p>
+  </div>
+
+  <div class="card">
+    <h2>When it deletes</h2>
+    <ul>
+      <li><strong>Names and hidden numbers:</strong> when the day ends at 3:00 AM. Only the day’s total and count stay.</li>
+      <li><strong>Transaction numbers:</strong> after 7 days.</li>
+      <li><strong>Daily totals:</strong> after about 13 months.</li>
+      <li><strong>The sound of a name:</strong> a temporary file, deleted as soon as it is made.</li>
+      <li><strong>Everything:</strong> when you uninstall the app or clear its data.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Nothing leaves the phone</h2>
+    <ul>
+      <li>The app has no internet permission, no account, no ads and no tracking.</li>
+      <li>It is not copied to Google backup.</li>
+      <li>It never sends messages.</li>
+      <li>We do not receive, sell or share any of your data, because it never reaches us. We cannot see it.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Permissions and why</h2>
+    <ul>
+      <li><strong>Notification access:</strong> to read the payment notifications from 127. You turn it on yourself in the phone’s settings, after the app explains why.</li>
+      <li><strong>Show notifications:</strong> to show “Geba is ON” while it listens. It never shows names or amounts.</li>
+      <li><strong>Foreground service:</strong> to keep listening while the screen is locked or another app is open. It runs only while you have switched the app ON.</li>
+      <li><strong>Keep the phone awake briefly:</strong> about 30 seconds after a payment, so it can be spoken with the screen off.</li>
+      <li>The app has no internet, SMS, contacts, location, camera or microphone permission.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Your choices</h2>
+    <ul>
+      <li>Switch the app OFF (hold the power button for 1 second): it reads nothing.</li>
+      <li>Turn off notification access for Geba in your phone’s settings at any time.</li>
+      <li>Clear the app’s data, or uninstall it, to delete everything at once.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Children</h2>
+    <p>Geba is a tool for drivers and is not meant for children.</p>
+  </div>
+
+  <div class="card">
+    <h2>Changes and contact</h2>
+    <p>If this policy changes, this page and its date are updated. Questions: <span class="placeholder">[CONTACT EMAIL]</span></p>
+  </div>
+</section>
+
+<hr>
+
+<!-- ================= AMHARIC ================= -->
+<section id="am" lang="am">
+  <h1>የግላዊነት ፖሊሲ</h1>
+  <p class="meta">
+    መተግበሪያ፦ ገባ (Geba፣ ለAndroid) · የተሻሻለው፦ ታኅሣሥ 16 ቀን 2019 ዓ.ም. (25 December 2026)<br>
+    አሳታሚ፦ <span class="placeholder">[PUBLISHER NAME]</span> · አድራሻ፦ <span class="placeholder">[CONTACT EMAIL]</span>
+  </p>
+
+  <div class="card summary">
+    <p>ገባ መጠኑንና የከፋዩን ስም ጮክ ብሎ ለመናገር ከ127 የሚመጡ የቴሌብር የክፍያ ማሳወቂያዎችን ያነባል። ሁሉም ነገር በስልክዎ ላይ ይቀራል። መተግበሪያው የኢንተርኔት ፈቃድ ስለሌለው ምንም ነገር ከስልኩ አይወጣም።</p>
+  </div>
+
+  <div class="card notice">
+    <p>ገባ የቴሌብር ወይም የኢትዮ ቴሌኮም ይፋዊ መተግበሪያ አይደለም፤ ከእነርሱ ጋር ግንኙነት የለውም።</p>
+  </div>
+
+  <div class="card">
+    <h2>የሚያነበው</h2>
+    <ul>
+      <li>በስልክዎ የመልእክት መተግበሪያ ውስጥ ከ127 የሚመጡ ማሳወቂያዎችን ብቻ፣ መተግበሪያው ሲበራ ብቻ። ሌሎች ማሳወቂያዎች ሁሉ ወዲያውኑ ችላ ይባላሉ።</li>
+      <li>ከክፍያ የሚጠቀመው መጠኑን፣ የከፋዩን ስም፣ ቴሌብር እንደሚያሳየው የተደበቀውን ቁጥር (ለምሳሌ 2519****2763) እና የግብይት ቁጥሩን ነው።</li>
+      <li>የመልእክቱን ጽሑፍና ቀሪ ሂሳብዎን በፍጹም አያስቀምጥም።</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>የሚያስቀምጠው፣ በዚህ ስልክ ላይ ብቻ</h2>
+    <ul>
+      <li>የዛሬ ክፍያዎች፦ መጠን፣ የከፋዩ ስም፣ የተደበቀ ቁጥርና ሰዓት።</li>
+      <li>አንድ ክፍያ አንድ ጊዜ ብቻ እንዲነገር የግብይት ቁጥሮች።</li>
+      <li>የእያንዳንዱ ቀን ድምርና የክፍያዎች ብዛት፣ ያለ ስም።</li>
+      <li>ቅንብሮችዎ፣ እና የትኛው የስልኩ ድምፅ የወንድ እንደሚመስል (የድምፆቹ ስሞችና የተለካው የድምፅ ቅላጼ)።</li>
+      <li>ከንግግር ገደብዎ በላይ የሆኑ ክፍያዎች አይቀመጡም፤ በ«ክፍያ አረጋግጥ» የሚጠብቁት አንድ ክፍያ ብቻ ይቀመጣል።</li>
+    </ul>
+    <p style="margin-top:10px">ይህ የሚቀመጠው ሌሎች መተግበሪያዎች ሊያነቡት በማይችሉት የመተግበሪያው የግል ማከማቻ ውስጥ ነው።</p>
+  </div>
+
+  <div class="card">
+    <h2>የሚሰርዘው መቼ ነው</h2>
+    <ul>
+      <li><strong>ስሞችና የተደበቁ ቁጥሮች፦</strong> ቀኑ ከሌሊቱ 9:00 ሰዓት (3:00 AM) ሲያልቅ። የቀኑ ድምርና ብዛት ብቻ ይቀራሉ።</li>
+      <li><strong>የግብይት ቁጥሮች፦</strong> ከ7 ቀን በኋላ።</li>
+      <li><strong>የየቀኑ ድምሮች፦</strong> ከ13 ወር ገደማ በኋላ።</li>
+      <li><strong>የስም ድምፅ፦</strong> ጊዜያዊ ፋይል፣ እንደተሠራ ወዲያውኑ ይሰረዛል።</li>
+      <li><strong>ሁሉም ነገር፦</strong> መተግበሪያውን ሲያራግፉ ወይም ውሂቡን ሲያጸዱ።</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>ምንም ነገር ከስልኩ አይወጣም</h2>
+    <ul>
+      <li>መተግበሪያው የኢንተርኔት ፈቃድ፣ መለያ፣ ማስታወቂያና ክትትል የለውም።</li>
+      <li>ወደ Google ምትኬ አይቀዳም።</li>
+      <li>መልእክት በፍጹም አይልክም።</li>
+      <li>ውሂብዎ ወደ እኛ ስለማይደርስ አንቀበለውም፣ አንሸጠውም፣ ለማንም አናጋራውም። ልናየውም አንችልም።</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>ፈቃዶችና ምክንያታቸው</h2>
+    <ul>
+      <li><strong>የማሳወቂያ መዳረሻ፦</strong> ከ127 የሚመጡ የክፍያ ማሳወቂያዎችን ለማንበብ። መተግበሪያው ምክንያቱን ካስረዳ በኋላ እርስዎ ራስዎ በስልኩ ቅንብሮች ውስጥ ያበሩታል።</li>
+      <li><strong>ማሳወቂያ ማሳየት፦</strong> እየሰማ ሳለ «ገባ በርቷል» ለማሳየት። ስም ወይም መጠን በፍጹም አያሳይም።</li>
+      <li><strong>ከፊት የሚሠራ አገልግሎት፦</strong> ስክሪኑ ሲቆለፍ ወይም ሌላ መተግበሪያ ሲከፈት መስማቱን እንዲቀጥል። የሚሠራው መተግበሪያውን ሲያበሩት ብቻ ነው።</li>
+      <li><strong>ስልኩን ለአጭር ጊዜ ነቅቶ ማቆየት፦</strong> ከክፍያ በኋላ ለ30 ሰከንድ ገደማ፣ ስክሪኑ ጠፍቶ እያለ ክፍያው እንዲነገር።</li>
+      <li>መተግበሪያው የኢንተርኔት፣ የኤስኤምኤስ፣ የእውቂያዎች፣ የአካባቢ፣ የካሜራ ወይም የማይክሮፎን ፈቃድ የለውም።</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>የእርስዎ ምርጫዎች</h2>
+    <ul>
+      <li>መተግበሪያውን ያጥፉ (የማብሪያ ቁልፉን ለ1 ሰከንድ ይያዙ)፦ ምንም አያነብም።</li>
+      <li>በማንኛውም ጊዜ በስልክዎ ቅንብሮች ውስጥ የገባን የማሳወቂያ መዳረሻ ማጥፋት ይችላሉ።</li>
+      <li>ሁሉንም በአንድ ጊዜ ለመሰረዝ የመተግበሪያውን ውሂብ ያጽዱ ወይም ያራግፉት።</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>ልጆች</h2>
+    <p>ገባ ለሾፌሮች የተሠራ መሣሪያ ነው፤ ለልጆች የታሰበ አይደለም።</p>
+  </div>
+
+  <div class="card">
+    <h2>ለውጦችና አድራሻ</h2>
+    <p>ይህ ፖሊሲ ከተቀየረ፣ ይህ ገጽና ቀኑ ይሻሻላሉ። ለጥያቄ፦ <span class="placeholder">[CONTACT EMAIL]</span></p>
+  </div>
+</section>
+</main>
+
+<footer>Geba · ገባ · 2026</footer>
+</div>
+</body>
+</html>
